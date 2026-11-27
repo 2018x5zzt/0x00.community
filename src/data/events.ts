@@ -451,8 +451,8 @@ export const starHunter: Event = {
 		{
 			q: { en: 'Who can take part?', 'zh-CN': '谁能参加？' },
 			a: {
-				en: 'Anyone aged 13 or over: students and working professionals alike. If you are under 18 you need a signed consent form from a guardian.',
-				'zh-CN': '13 岁以上谁都能报，在校学生、在职的人都可以；未满 18 岁的要交监护人同意书。',
+				en: 'Anyone aged 13 or over: students and working professionals alike.',
+				'zh-CN': '13 岁以上谁都能报，在校学生、在职的人都可以。',
 			},
 		},
 		{
