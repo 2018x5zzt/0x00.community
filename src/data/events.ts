@@ -108,7 +108,7 @@ export const starHunter: Event = {
 		{ label: { en: 'Main round', 'zh-CN': '正式赛' }, value: { en: 'Dec 1 – Dec 7, 2026, closing at 23:59:59', 'zh-CN': '2026 年 12 月 1 日 – 12 月 7 日 23:59:59' } },
 		{ label: { en: 'Entry', 'zh-CN': '参赛' }, value: { en: 'Individual: one person, no teams', 'zh-CN': '一人参赛，不组队' } },
 		{ label: { en: 'Who can enter', 'zh-CN': '谁能参加' }, value: { en: 'Anyone aged 13 or over: students and professionals', 'zh-CN': '13 岁以上谁都能报，学生、在职都可以' } },
-		{ label: { en: 'Prizes', 'zh-CN': '奖金' }, state: 'tbd' },
+		{ label: { en: 'Prizes', 'zh-CN': '奖金' }, value: { en: 'CNY 50,000 in all, before tax', 'zh-CN': '共 50,000 元（税前）' } },
 		{ label: { en: 'Time zone', 'zh-CN': '时区' }, value: { en: 'Beijing time (UTC+8)', 'zh-CN': '北京时间' }, state: 'tentative' },
 	],
 	pitch: {
@@ -192,7 +192,7 @@ export const starHunter: Event = {
 			id: 'signup',
 			name: { en: 'Registration', 'zh-CN': '报名' },
 			what: { en: 'Fill in the registration form. You enter alone; there are no teams.', 'zh-CN': '填报名表。一人参赛，不组队。' },
-			when: { en: 'Nov 27 (Fri) – Nov 30 (Mon) 23:59', 'zh-CN': '11/27（周五）– 11/30（周一）23:59' },
+			when: { en: 'Nov 27 (Fri) – Dec 7 (Mon) 23:59:59', 'zh-CN': '11/27（周五）– 12/7（周一）23:59:59' },
 			start: '2026-11-27',
 			end: '2026-11-30',
 			state: 'tentative',
@@ -235,7 +235,7 @@ export const starHunter: Event = {
 			id: 'finals',
 			name: { en: 'Finals', 'zh-CN': '决赛展示' },
 			what: { en: 'Shortlisted entrants demo their apps on Dopame OS and answer the judges, online.', 'zh-CN': '入围的选手线上演示和答辩。' },
-			when: { en: 'Dec 11 (Fri)', 'zh-CN': '12/11（周五）' },
+			when: { en: 'Dec 11 (Fri) 14:00–17:00', 'zh-CN': '12/11（周五）14:00–17:00' },
 			start: '2026-12-11',
 			end: '2026-12-11',
 			state: 'tentative',
@@ -252,7 +252,7 @@ export const starHunter: Event = {
 		{
 			id: 'payout',
 			name: { en: 'Prizes paid', 'zh-CN': '领奖' },
-			what: { en: 'Winners fill in the payout form themselves; prizes are paid within two weeks of the results.', 'zh-CN': '获奖人自己填领奖表，公布结果后 2 周内发完。' },
+			what: { en: 'Winners fill in the payout form themselves by Dec 18; prizes are paid within two weeks of the results.', 'zh-CN': '获奖人自己填领奖表，12/18 前填好，公布结果后 2 周内发完。' },
 			when: { en: 'Dec 11 (Fri) – Dec 25 (Fri)', 'zh-CN': '12/11（周五）– 12/25（周五）' },
 			start: '2026-12-11',
 			end: '2026-12-25',
@@ -285,8 +285,8 @@ export const starHunter: Event = {
 		{
 			title: { en: 'Claim a project', 'zh-CN': '认领项目' },
 			body: {
-				en: 'Claiming opens on December 1. Every project is claimed before it is worked on, and belongs to one person at a time.',
-				'zh-CN': '12 月 1 日开赛日开放认领。所有项目都要先认领再做，一个项目同一时间只归一人。',
+				en: 'Claiming opens on December 1. Every project is claimed before it is worked on, and belongs to one person at a time. You can hold two projects at once.',
+				'zh-CN': '12 月 1 日开赛日开放认领。所有项目都要先认领再做，一个项目同一时间只归一人；一人同时最多领 2 个。',
 			},
 		},
 		{
@@ -329,8 +329,8 @@ export const starHunter: Event = {
 		{
 			title: { en: 'Claims that stall', 'zh-CN': '放回清单' },
 			body: {
-				en: 'A claimed project with no progress for a while goes back on the list for someone else. How long, and what counts as progress, comes with the rules.',
-				'zh-CN': '认领后一段时间没有进展，项目放回清单，别人可以认领。多少天、「进展」看什么，随规则公布。',
+				en: 'A claimed project with no push for 5 days goes back on the list for someone else. To give one up yourself, open a give-up issue in enroll.',
+				'zh-CN': '领了 5 天一次都没推过代码，项目放回清单，别人可以认领。不想做了，在 enroll 开「放弃项目」的 issue。',
 			},
 		},
 	],
@@ -362,30 +362,30 @@ export const starHunter: Event = {
 		{
 			title: { en: 'Project points', 'zh-CN': '项目分' },
 			body: {
-				en: 'Each project that passes review scores by difficulty tier. Tiers look at stars, code size and how many dependencies it has.',
-				'zh-CN': '每个通过验收的项目按难度分档给分，分档看星数、代码量、依赖多少。',
+				en: 'Each project that passes review scores by difficulty tier: 30 points for tier A, 20 for B, 10 for C. Tiers look at stars, code size and how many dependencies it has.',
+				'zh-CN': '每个通过验收的项目按难度分档给分：A 档 30 分、B 档 20 分、C 档 10 分。分档看星数、代码量、依赖多少。',
 			},
 		},
 		{
 			title: { en: 'Judge points', 'zh-CN': '评委分' },
-			body: { en: 'Judges then score completeness and quality.', 'zh-CN': '评委再看完成度和质量打分。' },
+			body: { en: 'Judges score the six finalists on completeness (20) and quality (20), out of 40.', 'zh-CN': '评委给进决赛的 6 人打分：完成度 20 分、质量 20 分，满分 40 分。' },
 		},
 		{
 			title: { en: 'Ranking', 'zh-CN': '总分和名次' },
 			body: {
-				en: 'Entrants are ranked by total score; there are no special awards this time. Tiers, points per tier and how the two scores combine come with the rules.',
-				'zh-CN': '按总分排名，这一届不设单项奖。分几档、每档几分、两种分怎么合成总分，随规则公布。',
+				en: 'The top six by project points go to the finals, ranked by project points plus judge points; everyone else is ranked by project points. One prize per person, and no special awards this time.',
+				'zh-CN': '按项目分取前 6 名进决赛，决赛的总分 = 项目分 + 评委分；没进决赛的按项目分排。一人最多拿一个奖，这一届不设单项奖。',
 			},
 		},
 	],
 	prizes: [
-		{ title: { en: 'Awards and amounts', 'zh-CN': '奖项、名额和金额' }, body: { en: '', 'zh-CN': '' }, state: 'tbd' },
+		{ title: { en: 'Awards and amounts', 'zh-CN': '奖项、名额和金额' }, body: { en: 'CNY 50,000 in all, before tax: first prize 1 × 15,000; second prize 2 × 8,000; third prize 3 × 4,000; merit prize 7 × 1,000. The first three are for the finalists; merit prizes go to the others by project points. Prizes nobody qualifies for stay empty. Everyone who wins gets an e-certificate.', 'zh-CN': '一共 50,000 元，都是税前：一等奖 1 名 15,000 元，二等奖 2 名各 8,000 元，三等奖 3 名各 4,000 元，优秀奖 7 名各 1,000 元。一、二、三等奖从进决赛的人里评，优秀奖从其余的人里按项目分评；没人够格的奖空着。获奖的都发电子证书。' } },
 		{ title: { en: 'Special awards', 'zh-CN': '单项奖' }, body: { en: 'None this time.', 'zh-CN': '这一届不设。' } },
 		{
 			title: { en: 'Who pays', 'zh-CN': '谁发奖金' },
 			body: {
-				en: 'Prizes are paid directly to the winners by the organizers, with individual income tax withheld.',
-				'zh-CN': '奖金由主办方直接发给获奖选手，代扣个税。',
+				en: 'Prizes are paid directly to the winners (to a guardian for winners under 18). The amounts are before tax: individual income tax is withheld.',
+				'zh-CN': '奖金直接发给获奖选手，未满 18 岁的发给监护人。金额是税前的，代扣个税。',
 			},
 		},
 	],
@@ -477,8 +477,8 @@ export const starHunter: Event = {
 		{
 			q: { en: 'What if the project I claimed cannot be migrated?', 'zh-CN': '认领后发现迁移不了怎么办？' },
 			a: {
-				en: 'For example because it needs something Dopame OS does not have yet. Whether a clear write-up of why earns points, and how to give the project up, come with the rules.',
-				'zh-CN': '比如要用的能力 Dopame OS 还没有。写清做不了的原因给不给分、怎么放弃，随规则公布。',
+				en: 'For example because it needs something Dopame OS does not have yet. A project that cannot be migrated earns no points; give it up with a give-up issue in enroll and claim another.',
+				'zh-CN': '比如要用的能力 Dopame OS 还没有。迁移不成的项目不给分；在 enroll 开「放弃项目」的 issue 交回去，再领别的。',
 			},
 		},
 		{
